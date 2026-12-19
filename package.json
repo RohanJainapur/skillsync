@@ -1,0 +1,12 @@
+{
+  "name": "skillsync",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix frontend",
+    "setup": "npm ci --prefix frontend && npm ci --prefix backend",
+    "build": "npm run build --prefix frontend",
+    "start": "npm start --prefix backend",
+    "test": "npm run lint --prefix frontend && node --test frontend/analytics.test.js frontend/planner.test.js && npm test --prefix backend",
+    "test:production": "npm run build && node --test backend/production.test.js"
+  }
+}

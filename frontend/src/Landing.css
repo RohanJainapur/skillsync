@@ -1,0 +1,41 @@
+﻿.landing { width: min(90%, 1140px); padding-top: 24px; }
+.landing header { margin: 0; }
+.wordmark, .landing header > div, .sample-top { display: flex; align-items: center; gap: 12px; }
+.wordmark { font-size: 1.4rem; font-weight: 750; letter-spacing: -.05em; }
+.intro { display: grid; grid-template-columns: 1.15fr 1fr; gap: 5%; align-items: center; margin: clamp(40px, 8vh, 96px) 0; }
+.intro h1 { font-size: clamp(2.5rem, 5.6vw, 4.9rem); line-height: 1.05; letter-spacing: -.065em; margin: 18px 0 24px; }
+.intro em { color: #4457ce; font-style: normal; }
+.intro > div:first-child > small:first-child { letter-spacing: .14em; font-weight: 700; font-size: .75rem; }
+.intro > div:first-child > p { max-width: 42ch; font-size: 1.15rem; line-height: 1.65; }
+.intro .actions { margin: 30px 0 12px; }
+.sample { padding: clamp(16px, 3.2vw, 46px); border-radius: 30px; background: radial-gradient(ellipse at 90% 10%, #a8f1db 0%, transparent 58%), linear-gradient(135deg, #5765e9, #272c75); }
+.sample section { box-shadow: 0 18px 40px #17165140; }
+.sample-top { justify-content: space-between; font-size: .9rem; }
+.sample h2 { margin: 4px 0 18px; font-size: 1.35rem; }
+.sample progress { margin-bottom: 14px; }
+.sample label { display: flex; gap: 10px; align-items: center; border-top: 1px solid #8292c241; padding: 12px 0; cursor: pointer; }
+.sample input { flex: none; width: 18px; height: 18px; margin: 0; accent-color: #147c70; }
+.sample s { opacity: .75; }
+.features { border-top: 1px solid #8292c255; padding-top: 28px; display: grid; grid-template-columns: repeat(3,1fr); gap: 36px; }
+.features h2 { margin-bottom: 6px; }
+[data-theme="dark"] .intro em { color: #abb8ff; }
+.workspace nav button[aria-current] { box-shadow: inset 3px 0 #5265ea; }
+.workspace .brand { margin-bottom: 22px; }
+.workspace nav { gap: 3px; margin-bottom: 18px; }
+.workspace .metrics section { border-top: 3px solid #8491f2; }
+.workspace .metrics section:nth-child(2) { border-color: #c0c9d8; }
+.workspace .metrics section:nth-child(3) { border-top-color: #efa740; }
+.workspace .metrics section:last-child { border-top-color: #18ac91; }
+@media(max-width:800px) {
+  .intro, .features { grid-template-columns: 1fr; gap: 28px; }
+  .intro h1 { font-size: clamp(2.25rem, 9.6vw, 4rem); }
+  .landing header button { padding: 8px 10px; }
+  .landing header > div { gap: 6px; }
+  .workspace nav { display: flex; overflow-x: auto; padding: 4px; }
+  .workspace nav button { flex: none; padding: 9px 13px; }
+  .workspace .brand, .workspace nav { margin-bottom: 6px; }
+}
+@media(max-width:420px) {
+  .landing header { justify-content: center; gap: 14px; }
+  .sample-top { flex-wrap: wrap; gap: 2px; }
+}

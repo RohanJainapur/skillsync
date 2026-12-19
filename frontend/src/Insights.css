@@ -1,0 +1,34 @@
+﻿.trends, .suggestions { margin-bottom: 18px; }
+.week-scroll { overflow-x: auto; }
+.week-chart { display: flex; margin: 20px 0 12px; }
+.week { flex: 1; text-align: center; }
+.column { display: flex; align-items: end; height: 112px; width: 48%; max-width: 40px; margin: 6px auto; background: #8996c229; }
+.column, .column div { border-radius: 6px; }
+.column div { width: 100%; background: #6476eb; }
+.week:last-child .column div { background: #0ba78c; }
+.suggestions small { display: block; }
+.portfolio-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
+.portfolio-tools label { margin-right: auto; }
+.portfolio { overflow-wrap: anywhere; border-top: 5px solid #5265ea; }
+.portfolio h2 { font-size: 2rem; margin: 6px 0; }
+.portfolio p { white-space: pre-wrap; }
+.portfolio h3 { margin: 26px 0 8px; break-after: avoid; }
+.portfolio-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 4ch;
+  gap: 16px;
+  align-items: center;
+  border-top: 1px solid #8898bb55;
+  padding: 12px 0;
+  break-inside: avoid;
+}
+.portfolio-row span { text-align: right; }
+.private-note { font-size: .9rem; margin-top: 14px; }
+@media print {
+  body:has(.portfolio) .workspace { display: block; }
+  body:has(.portfolio) aside, body:has(.portfolio) main > :not(.portfolio) { display: none; }
+  body:has(.portfolio) main { width: 100%; padding: 0; }
+  html body:has(.portfolio), html body .portfolio, html body .portfolio :is(p, small) {
+    background: white; color: #172343; color-scheme: light; box-shadow: none;
+  }
+}
